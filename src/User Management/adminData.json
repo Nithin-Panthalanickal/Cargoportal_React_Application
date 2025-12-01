@@ -1,0 +1,22 @@
+[
+  {
+    "id": 1,
+    "adminId": "ADM001",
+    "language": "English",
+    "emailId": "alice@company.com",
+    "role": "Super Admin",
+    "region": "APAC",
+    "branch": "Mumbai",
+    "contactNo": "+91-9876543210"
+  },
+  {
+    "id": 2,
+    "adminId": "ADM002",
+    "language": "English",
+    "emailId": "bob@company.com",
+    "role": "Admin",
+    "region": "EMEA",
+    "branch": "London",
+    "contactNo": "+44-7700123456"
+  }
+]
